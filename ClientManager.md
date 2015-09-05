@@ -54,3 +54,20 @@ clientManager.addCommandListener('chat', function(client, data) {
 });
 ```
 
+##### `.on(String eventName, Function handler)`
+
+Register a function to run for a given `ClientManager` event. See [ClientManager events](#events) for a full list of events you can register on.
+
+### Events
+
+##### `commandReceived -> client, data`
+
+Fires when a command is received from any client in this `ClientManager`. Passes the triggering client object and the data sent by that client (a command object) to the handler function.
+
+##### `clientAdded -> client`
+
+Fires when a client is added into this `ClientManager`. Passes the added client to the handler.
+
+##### `clientDropped -> client`
+
+Fires when a client closes its connection to the server. Passes the dropped client to the handler. This is different from when a client is removed from this `ClientManager`, as it only fires when the client itself has ended the connection (typically meaning the player has quit the game)
