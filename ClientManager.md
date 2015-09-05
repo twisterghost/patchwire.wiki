@@ -6,6 +6,8 @@ var server = new Server(function(client) {
 });
 ```
 
+A `ClientManager` is usually used to handle `Client` objects in various states. For example, you may have a `lobbyManager` which handles users that are in a game lobby, or a `gameManager` that handles users in-game.
+
 ### Instance
 
 ##### `new ClientManager() -> ClientManager`
