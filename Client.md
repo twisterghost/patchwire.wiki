@@ -1,4 +1,4 @@
-The `Client` class represents a single connection from a user client. It can be put into a `ClientManager` instance, and is the primary way to send data to and receive data from remote players.
+The `Client` class represents a single connection from a user client. It can be put into a [[ClientManager]] instance, and is the primary way to send data to and receive data from remote players.
 
 ### Instance
 
