@@ -2,7 +2,7 @@ The `Server` class represents the actual networking server that will allow incom
 
 ### Instance
 
-##### `new Server(Functio0n<Client> connectionHandler) -> Server`
+##### `new Server(Function<Client> connectionHandler) -> Server`
 
 Creates a new server instance and registers a callback function for when a [[Client]] connects to the server. The server will construct a `Client` instance and pass it into the handler. Typically you will want to immediately put the `Client` into a `ClientManager`
 
