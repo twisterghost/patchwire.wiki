@@ -6,7 +6,7 @@ A command is a JavaScript object that follows a contract and is used to send dat
 }
 ```
 
-Beyond the `command` property, you can specify any arbitrary key/value pairing that you like:
+Beyond the `command` property, you can specify any arbitrary key/value pairing that you like to add data to the command for the client application to consume:
 
 ```JavaScript
 {
