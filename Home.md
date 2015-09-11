@@ -6,7 +6,7 @@
 
 ## Systems
 
-# [[Tick Mode]]
+* [[Tick Mode]]
 
 ## Client Information
 
