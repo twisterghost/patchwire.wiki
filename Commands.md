@@ -1,4 +1,4 @@
-A command is a JavaScript object that follows a certain contract and is used to send data to/from client applications. Commands can be singular commands, or a batch of commands. The basic command contract is as follows:
+A command is a JavaScript object that follows a contract and is used to send data to/from client applications. Commands can be singular commands, or a batch of commands. The basic command contract is as follows:
 
 ```JavaScript
 {
