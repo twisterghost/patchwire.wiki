@@ -60,6 +60,26 @@ clientManager.addCommandListener('chat', function(client, data) {
 
 Register a function to run for a given `ClientManager` event. See [ClientManager events](#events) for a full list of events you can register on.
 
+##### `.setTickMode(Boolean onOff)`
+
+Enables or disables [[Tick Mode]] for this `ClientManager`. Disabling tick mode with this method will stop ticking.
+
+##### `.setTickRate(Number newTickRate)`
+
+Set the rate that this `ClientManager` should tick at when tick mode is enabled and running. `newTickRate` is the time in milliseconds between ticks. Default tick rate is `1000 / 60` (60 ticks per second)
+
+##### `.startTicking()`
+
+Begins ticking once tick mode is enabled with `.setTickMode`
+
+##### `stopTicking()`
+
+Stops ticking when ticking is running
+
+##### `tick()`
+
+Runs a tick for all `Client` objects in this `ClientManager`
+
 ### Events
 
 ##### `commandReceived -> client, data`
@@ -73,3 +93,7 @@ Fires when a client is added into this `ClientManager`. Passes the added client 
 ##### `clientDropped -> client`
 
 Fires when a client closes its connection to the server. Passes the dropped client to the handler. This is different from when a client is removed from this `ClientManager`, as it only fires when the client itself has ended the connection (typically meaning the player has quit the game)
+
+##### `tick`
+
+Fires when a tick happens when `Tick Mode` is enabled and running.
