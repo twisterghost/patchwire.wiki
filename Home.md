@@ -1,9 +1,13 @@
-Here you can find documentation for patchwire's components.
-
-## Object Documentation
+## Classes
 
 * [[Server]]
 * [[ClientManager]]
 * [[Client]]
 
-More to come soon
+## Examples
+
+*Coming soon*
+
+## Client Information
+
+*Coming soon*
