@@ -35,6 +35,14 @@ Registers an event handler on the underlying [net.Socket](https://nodejs.org/api
 
 Specify a callback function to pass any data received from this client into. This is primarily used by `ClientManager` instances, but you can specify extra handlers manually.
 
+##### `.setTickMode(Boolean onOff)`
+
+Turn on or off [[Tick Mode]] for this `Client`. When tick mode is on, commands passed into `.send()` will be stored until `.tick()` is called and then sent together.
+
+##### `.tick()`
+
+Sends all queued commands since the last time `.tick` was called when tick mode is on for this client.
+
 ### Static
 
 ##### `Client.getObjectFromRaw(Buffer socketData)`
