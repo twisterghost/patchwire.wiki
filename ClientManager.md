@@ -38,6 +38,10 @@ Adds the given `Client` to this `ClientManager`
 
 Removes the client with the matching `clientId` from this instance and returns the client it removed, or `undefined` if no client was found with the given `clientId`
 
+##### `.disconnectClient(Client client, String reason = '')`
+
+Destroys and removes the given client, firing a `clientDropped` event. Useful for non-graceful client drops.
+
 ##### `.broadcast([String command,] Object data)`
 
 Sends the given command to all `Client` objects in this instance. As with [Client.send](https://github.com/twisterghost/patchwire/wiki/Client#sendstring-command-object-data), specifying the `command` string is optional if the `data` object is a fully formed command object.
