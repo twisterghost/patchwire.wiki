@@ -94,9 +94,9 @@ Fires when a command is received from any client in this `ClientManager`. Passes
 
 Fires when a client is added into this `ClientManager`. Passes the added client to the handler.
 
-##### `clientDropped -> client`
+##### `clientDropped -> {client, reason}`
 
-Fires when a client closes its connection to the server. Passes the dropped client to the handler. This is different from when a client is removed from this `ClientManager`, as it only fires when the client itself has ended the connection (typically meaning the player has quit the game)
+Fires when a client closes its connection to the server. Passes an object with `client` and `reason` as keys to the handler. This is different from when a client is removed from this `ClientManager`, as it only fires when the client itself has ended the connection (typically meaning the player has quit the game)
 
 ##### `tick`
 
