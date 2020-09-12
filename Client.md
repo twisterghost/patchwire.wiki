@@ -15,10 +15,6 @@ client.send('message', {content: 'hello world'});
 client.send({command: 'message', content: 'hello world'});
 ```
 
-##### `.batchSend(Array commandList)`
-
-Given an array of command objects, send all to the client. `batchSend` attempts to send all of the data at once with the `batch` flag enabled. The client will detect that this is a batched set of commands and will execute all commands in the order that they appear in the array.
-
 ##### `.set(String key, Mixed value)`
 
 Save data to this client instance. This data exists on the server only and is not sent to the client. Use this to store information locally about the client.
@@ -34,6 +30,21 @@ Registers an event handler on the underlying [net.Socket](https://nodejs.org/api
 ##### `.onData(Function callback)`
 
 Specify a callback function to pass any data received from this client into. This is primarily used by `ClientManager` instances, but you can specify extra handlers manually.
+
+
+##### `.addCommandListener(String command, Function<Object data> handler)`
+
+Register a function to run when this instance receives a command object. The function will be passed the the command object.
+
+```JavaScript
+client.addCommandListener('register', function(client, data) {
+    console.log(client.clientId + ' has registered');
+});
+```
+
+##### `.removeCommandListener(String command, Function<Object data> handler)`
+
+Removes the given function that has been registered as a command listener.
 
 ##### `.setTickMode(Boolean onOff)`
 
