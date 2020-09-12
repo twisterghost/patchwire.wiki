@@ -56,6 +56,10 @@ clientManager.addCommandListener('chat', function(client, data) {
 });
 ```
 
+##### `.removeCommandListener(String command, Function<Client client, Object data> handler)`
+
+Removes the given function that has been registered as a command listener.
+
 ##### `.on(String eventName, Function handler)`
 
 Register a function to run for a given `ClientManager` event. See [ClientManager events](#events) for a full list of events you can register on.
